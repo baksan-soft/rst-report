@@ -7,8 +7,25 @@
 
 ## Установка
 
+Пока пакет не опубликован на PyPI, установка — из GitHub:
+
 ```bash
+pip install "git+https://github.com/baksan-soft/rst-report.git"
+```
+
+Можно закрепить версию:
+
+```bash
+pip install "git+https://github.com/baksan-soft/rst-report.git@v0.1.0"
+```
+
+### Для разработки
+
+```bash
+git clone https://github.com/baksan-soft/rst-report.git
+cd rst-report
 pip install -e ".[dev]"
+pytest -q
 ```
 
 ## Быстрый старт

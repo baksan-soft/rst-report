@@ -9,7 +9,7 @@ description = "Генератор отчётов в формате reStructuredT
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Mikhail Zasimovich", email = "mzasimov@gmail.com" }]
 keywords = ["rst", "sphinx", "report", "restructuredtext"]
 classifiers = [
     "Programming Language :: Python :: 3",
